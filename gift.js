@@ -2,8 +2,7 @@
   const next = document.querySelector('.next');
   const prev = document.querySelector('.prev');
 
-  const scrollAmount = 340; // Adjust based on card width
-
+  const scrollAmount = 340; 
   next.addEventListener('click', () => {
     slide.scrollBy({ left: scrollAmount, behavior: 'smooth' });
   });

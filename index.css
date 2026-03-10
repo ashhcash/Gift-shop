@@ -92,7 +92,7 @@ body{
     color: #f1d1a4;
 }
 .midimg{
-    background-image: url(gift.jpeg);
+    background-image: url(images/gift.jpeg);
     height: 80vh;
     width: 50%;
     background-size: cover;
@@ -133,7 +133,7 @@ body{
 .simg{
     height: 380px;
     width: 300px;
-    background-image: url(shoe1.jpg);
+    background-image: url(images/shoe1.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
@@ -143,73 +143,73 @@ body{
     transition: 0.5s ease;
 }
 .simg:hover{
-    background-image: url(shoe2.jpg);
+    background-image: url(images/shoe2.jpg);
 }
 .simg1{
     height: 380px;
     width: 300px;
-    background-image: url(diary1.jpg);
+    background-image: url(images/diary1.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
 }
 .simg1:hover{
-    background-image: url(diary2.jpg);
+    background-image: url(images/diary2.jpg);
 }
 .simg2{
     height: 380px;
     width: 300px;
-    background-image: url(bag1.jpg);
+    background-image: url(images/bag1.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
 }
 .simg2:hover{
-    background-image: url(bag2.jpg);
+    background-image: url(images/bag2.jpg);
 }
 .simg3{
     height: 380px;
     width: 300px;
-    background-image: url(case1.jpg);
+    background-image: url(images/case1.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
 }
 .simg3:hover{
-    background-image: url(case2.jpg);
+    background-image: url(images/case2.jpg);
 }
 .simg4{
     height: 380px;
     width: 300px;
-    background-image: url(clip1.jpg);
+    background-image: url(images/clip1.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
 }
 .simg4:hover{
-    background-image: url(clip2.jpg);
+    background-image: url(images/clip2.jpg);
 }
 .simg5{
     height: 380px;
     width: 300px;
-    background-image: url(note1.jpg);
+    background-image: url(images/note1.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
 }
 .simg5:hover{
-    background-image: url(note2.jpg);
+    background-image: url(images/note2.jpg);
 }
 .simg6{
     height: 380px;
     width: 300px;
-    background-image: url(pen1.jpg);
+    background-image: url(images/pen1.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
 }
 .simg6:hover{
-    background-image: url(pen2.jpg);
+    background-image: url(images/pen2.jpg);
 }
 
 .slide1 p{
@@ -232,7 +232,7 @@ body{
     width: 100%;
     height: 100%;
     min-height: 1200px;
-    background-image: url(bg.png);
+    background-image: url(images/bg.png);
     margin-top: 40%;
     background-repeat: no-repeat;
     background-size: cover;
@@ -276,7 +276,7 @@ body{
     
 }
 .bed{
-    background-image: url(bed2.jpg);
+    background-image: url(images/bed2.jpg);
     height: 480px;
     width: 50%;
     max-width: 480px;
@@ -287,14 +287,14 @@ body{
 
 }
 .bed:hover{
-    background-image: url(bed1.jpg);
+    background-image: url(images/bed1.jpg);
     height: 480px;
     width: 50%;
     max-width: 480px;
     background-size: cover;
 }
 .plate{
-    background-image: url(plate1.jpg);
+    background-image: url(images/plate1.jpg);
     height: 480px;
     width: 50%;
     max-width: 480px;
@@ -305,7 +305,7 @@ body{
 
 }
 .plate:hover{
-    background-image: url(plate2.jpg);
+    background-image: url(images/plate2.jpg);
     height: 480px;
     width: 50%;
     max-width: 480px;
